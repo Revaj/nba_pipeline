@@ -1,0 +1,501 @@
+LOC_X,LOC_Y,SHOT_DISTANCE,BASIC_ZONE,ACTION_FAMILY,SHOT_MADE,PROB_ACIERTO
+-16.3,25.65,26,Above the Break 3,Jump,0,0.353951
+-24.1,7.35,24,Right Corner 3,Jump,0,0.38566533
+22.4,18.35,25,Above the Break 3,Jump,0,0.38327238
+-1.3,5.85,1,Restricted Area,Dunk,1,0.89371127
+-23.2,15.25,25,Above the Break 3,Jump,0,0.38749236
+3.7,6.05,3,Restricted Area,Layup,1,0.49662623
+-0.0,7.85,2,Restricted Area,Layup,1,0.5780726
+4.0,5.25,4,In The Paint (Non-RA),Layup,0,0.39664048
+23.0,16.15,25,Above the Break 3,Jump,0,0.38152692
+1.5,6.05,1,Restricted Area,Layup,1,0.6764495
+2.5,9.25,4,In The Paint (Non-RA),Layup,0,0.41964802
+0.7,7.75,2,Restricted Area,Dunk,1,0.85882187
+-7.6,13.05,10,In The Paint (Non-RA),Hook,0,0.45495906
+0.6,20.45,15,Mid-Range,Jump,0,0.4642027
+1.0,8.75,3,Restricted Area,Layup,1,0.49123943
+6.7,12.65,9,In The Paint (Non-RA),Jump,1,0.44289216
+3.4,6.35,3,Restricted Area,Dunk,1,0.69630593
+-1.7,4.85,1,Restricted Area,Layup,1,0.70259225
+-1.1,36.15,30,Above the Break 3,Jump,1,0.35017398
+2.5,17.45,12,In The Paint (Non-RA),Jump,1,0.45175618
+-23.7,5.25,23,Right Corner 3,Jump,0,0.39030513
+22.1,17.15,25,Above the Break 3,Jump,0,0.38037747
+-23.2,9.05,23,Right Corner 3,Jump,1,0.3775274
+1.8,4.25,2,Restricted Area,Dunk,1,0.75823706
+-5.6,9.75,7,In The Paint (Non-RA),Layup,0,0.35702682
+0.4,5.25,0,Restricted Area,Layup,1,0.70892733
+-3.8,9.55,5,In The Paint (Non-RA),Jump,1,0.438891
+1.1,12.35,7,In The Paint (Non-RA),Jump,1,0.45275304
+12.6,4.25,12,Mid-Range,Jump,0,0.4362845
+-1.1,5.75,1,Restricted Area,Dunk,1,0.8805877
+-23.8,14.55,25,Above the Break 3,Jump,0,0.38632524
+-1.0,8.45,3,Restricted Area,Layup,0,0.48863226
+-0.0,5.25,0,Restricted Area,Tip,1,0.6363763
+6.5,5.75,6,In The Paint (Non-RA),Layup,0,0.38119483
+2.1,5.75,2,Restricted Area,Dunk,1,0.7971993
+-1.2,6.05,1,Restricted Area,Dunk,1,0.84327644
+3.7,7.15,4,In The Paint (Non-RA),Jump,1,0.4384677
+3.6,7.35,4,In The Paint (Non-RA),Layup,1,0.41663504
+-7.8,29.75,25,Above the Break 3,Jump,0,0.36789474
+2.0,7.85,3,Restricted Area,Dunk,1,0.6671183
+-7.0,30.95,26,Above the Break 3,Jump,0,0.36000386
+-15.9,25.75,25,Above the Break 3,Jump,1,0.36790857
+-23.0,7.75,23,Right Corner 3,Jump,0,0.3812648
+23.4,3.15,23,Left Corner 3,Jump,0,0.39047185
+1.3,9.05,4,In The Paint (Non-RA),Hook,0,0.47094595
+0.6,7.75,2,Restricted Area,Tip,0,0.5639709
+-4.4,11.15,7,In The Paint (Non-RA),Jump,0,0.4400824
+1.1,6.25,1,Restricted Area,Tip,1,0.61871845
+22.8,15.55,25,Above the Break 3,Jump,0,0.38406634
+4.8,8.15,5,In The Paint (Non-RA),Hook,0,0.4707321
+23.3,14.55,25,Above the Break 3,Jump,0,0.38368037
+9.6,30.35,26,Above the Break 3,Jump,1,0.3577237
+-1.8,4.75,1,Restricted Area,Layup,1,0.72075766
+-21.7,20.85,26,Above the Break 3,Jump,0,0.32240817
+-23.4,17.25,26,Above the Break 3,Jump,0,0.26898703
+-0.1,30.45,25,Above the Break 3,Jump,0,0.36469695
+-2.3,6.85,2,Restricted Area,Layup,0,0.57725966
+23.8,4.35,23,Left Corner 3,Jump,1,0.39687368
+2.9,6.05,3,Restricted Area,Layup,0,0.49631265
+7.4,10.75,9,In The Paint (Non-RA),Jump,0,0.4367855
+2.1,3.95,2,Restricted Area,Tip,1,0.5589379
+-22.9,3.35,22,Right Corner 3,Jump,1,0.3973281
+5.4,7.05,5,In The Paint (Non-RA),Layup,1,0.37948135
+2.3,5.35,2,Restricted Area,Layup,1,0.5698881
+-1.0,6.25,1,Restricted Area,Layup,1,0.66701305
+19.9,21.65,25,Above the Break 3,Jump,1,0.37393874
+-6.2,10.75,8,In The Paint (Non-RA),Jump,0,0.44102788
+2.2,32.55,27,Above the Break 3,Jump,0,0.36103383
+-5.0,7.85,5,In The Paint (Non-RA),Layup,0,0.37734696
+-24.1,4.15,24,Right Corner 3,Jump,0,0.38982838
+-21.8,20.75,26,Above the Break 3,Jump,0,0.37333748
+1.2,14.05,8,In The Paint (Non-RA),Jump,1,0.45786262
+-1.2,6.55,1,Restricted Area,Layup,1,0.6681759
+-23.3,4.35,23,Right Corner 3,Jump,1,0.38669744
+-23.4,4.45,23,Right Corner 3,Jump,1,0.38148987
+-22.5,12.15,23,Right Corner 3,Jump,0,0.34538493
+-7.0,56.05,51,Backcourt,Jump,0,0.063905105
+-12.5,30.65,28,Above the Break 3,Jump,0,0.33436412
+7.8,10.05,9,In The Paint (Non-RA),Jump,0,0.4337065
+0.1,8.05,2,Restricted Area,Hook,1,0.5776917
+24.1,3.05,24,Left Corner 3,Jump,0,0.39621451
+1.8,13.65,8,In The Paint (Non-RA),Jump,0,0.44739267
+3.3,32.45,27,Above the Break 3,Jump,0,0.35359976
+-2.2,17.85,12,In The Paint (Non-RA),Jump,0,0.45103583
+4.7,10.65,7,In The Paint (Non-RA),Layup,1,0.37335408
+24.4,3.85,24,Left Corner 3,Jump,1,0.39057365
+-23.4,5.35,23,Right Corner 3,Jump,1,0.37795407
+-16.2,21.15,22,Mid-Range,Jump,0,0.3762659
+-0.2,11.55,6,In The Paint (Non-RA),Hook,0,0.48478347
+-23.2,4.45,23,Right Corner 3,Jump,1,0.37979913
+6.6,10.65,8,In The Paint (Non-RA),Jump,1,0.43138245
+4.0,15.95,11,In The Paint (Non-RA),Jump,0,0.43580934
+-20.7,20.45,25,Above the Break 3,Jump,0,0.36956382
+-23.4,16.25,25,Above the Break 3,Jump,0,0.3709359
+-1.3,6.05,1,Restricted Area,Layup,1,0.65481925
+4.5,31.05,26,Above the Break 3,Jump,1,0.3674696
+0.2,7.05,1,Restricted Area,Layup,0,0.6674683
+0.5,9.65,4,In The Paint (Non-RA),Layup,1,0.41728023
+-19.5,22.75,26,Above the Break 3,Jump,0,0.3646127
+-15.7,26.15,26,Above the Break 3,Jump,0,0.36695033
+1.8,31.25,26,Above the Break 3,Jump,0,0.37725115
+4.5,9.05,5,In The Paint (Non-RA),Hook,0,0.4556233
+-0.6,6.75,1,Restricted Area,Layup,1,0.6762907
+-1.3,14.35,9,In The Paint (Non-RA),Jump,1,0.45897293
+2.2,9.35,4,In The Paint (Non-RA),Layup,0,0.4167055
+-0.0,7.05,1,Restricted Area,Dunk,1,0.8938375
+-7.5,9.35,8,In The Paint (Non-RA),Layup,0,0.36624223
+-0.4,8.45,3,Restricted Area,Layup,0,0.49497578
+-23.0,12.35,24,Right Corner 3,Jump,1,0.3810355
+-14.3,27.35,26,Above the Break 3,Jump,1,0.36322388
+-0.1,6.55,1,Restricted Area,Dunk,1,0.88691574
+14.5,26.75,25,Above the Break 3,Jump,0,0.37005246
+23.2,5.95,23,Left Corner 3,Jump,0,0.39138633
+-19.7,21.45,25,Above the Break 3,Jump,0,0.37240034
+-13.5,20.65,20,Mid-Range,Jump,1,0.39600286
+-0.5,7.55,2,Restricted Area,Layup,0,0.55563587
+-22.7,4.75,22,Right Corner 3,Jump,1,0.37640715
+11.3,49.75,45,Backcourt,Jump,0,0.06344699
+-0.4,13.35,8,In The Paint (Non-RA),Jump,1,0.46208724
+1.0,6.85,1,Restricted Area,Layup,1,0.6685614
+1.2,6.75,1,Restricted Area,Dunk,1,0.8840596
+0.4,6.55,1,Restricted Area,Dunk,1,0.8875612
+1.0,5.95,1,Restricted Area,Dunk,1,0.8703772
+-23.2,3.35,23,Right Corner 3,Jump,0,0.4028759
+0.2,6.75,1,Restricted Area,Layup,1,0.669275
+1.7,6.55,2,Restricted Area,Layup,0,0.5854525
+0.2,6.85,1,Restricted Area,Layup,0,0.6712477
+-10.4,33.55,30,Above the Break 3,Jump,0,0.3423219
+20.1,13.65,21,Mid-Range,Jump,1,0.38446987
+-0.2,10.75,5,In The Paint (Non-RA),Jump,1,0.47192562
+-17.2,25.35,26,Above the Break 3,Jump,1,0.3613446
+17.6,23.75,25,Above the Break 3,Jump,1,0.36822507
+1.5,6.75,2,Restricted Area,Layup,1,0.55715746
+4.2,21.65,16,Mid-Range,Jump,1,0.44704938
+1.2,12.35,7,In The Paint (Non-RA),Jump,0,0.45261213
+-22.9,5.35,22,Right Corner 3,Jump,0,0.3852343
+0.1,13.65,8,In The Paint (Non-RA),Hook,0,0.50973684
+12.3,27.85,25,Above the Break 3,Jump,0,0.36519313
+-13.0,32.55,30,Above the Break 3,Jump,0,0.31667456
+4.9,31.65,26,Above the Break 3,Jump,1,0.3407731
+0.7,15.95,10,In The Paint (Non-RA),Jump,1,0.44545466
+-1.3,6.05,1,Restricted Area,Layup,1,0.66430426
+-3.1,16.05,11,In The Paint (Non-RA),Jump,0,0.44539914
+0.9,30.05,24,Above the Break 3,Jump,1,0.38050798
+9.6,28.65,25,Above the Break 3,Jump,1,0.37277162
+22.9,6.85,22,Left Corner 3,Jump,0,0.38125244
+20.5,19.25,24,Above the Break 3,Jump,1,0.38335693
+-1.6,5.25,1,Restricted Area,Layup,0,0.6806092
+9.4,6.75,9,Mid-Range,Jump,0,0.4430577
+-16.1,25.05,25,Above the Break 3,Jump,1,0.36882788
+-9.7,29.45,26,Above the Break 3,Jump,0,0.36026725
+17.9,15.85,20,Mid-Range,Jump,1,0.40190598
+-3.7,7.35,4,In The Paint (Non-RA),Jump,1,0.43875483
+12.6,29.75,27,Above the Break 3,Jump,1,0.3459581
+-0.4,15.15,9,In The Paint (Non-RA),Jump,0,0.46994203
+16.1,25.05,25,Above the Break 3,Jump,0,0.3682811
+-1.7,8.35,3,Restricted Area,Layup,1,0.48742723
+12.6,29.25,27,Above the Break 3,Jump,0,0.3465083
+-13.5,27.15,25,Above the Break 3,Jump,0,0.36761305
+-18.6,22.45,25,Above the Break 3,Jump,0,0.36583096
+-0.4,5.75,0,Restricted Area,Layup,1,0.7151628
+0.6,5.35,0,Restricted Area,Layup,0,0.7229296
+-2.2,10.85,6,In The Paint (Non-RA),Layup,0,0.3676884
+3.1,8.15,4,In The Paint (Non-RA),Jump,0,0.41895106
+-0.0,5.25,0,Restricted Area,Tip,1,0.5920817
+-17.4,24.55,25,Above the Break 3,Jump,0,0.36880615
+1.6,5.25,1,Restricted Area,Layup,1,0.67805886
+1.1,5.25,1,Restricted Area,Layup,1,0.6800584
+0.9,5.05,0,Restricted Area,Layup,1,0.7269475
+8.9,9.85,10,Mid-Range,Jump,0,0.4359114
+19.1,20.55,24,Above the Break 3,Jump,1,0.3733184
+-2.6,7.65,3,Restricted Area,Layup,0,0.48429838
+-0.2,5.65,0,Restricted Area,Dunk,0,0.9241886
+19.0,22.15,25,Above the Break 3,Jump,1,0.36079296
+8.9,7.65,9,Mid-Range,Jump,0,0.43374902
+-20.1,20.55,25,Above the Break 3,Jump,0,0.37064543
+4.3,12.05,8,In The Paint (Non-RA),Jump,0,0.44274
+3.8,7.65,4,In The Paint (Non-RA),Jump,1,0.42515054
+-23.2,11.05,23,Right Corner 3,Jump,1,0.36197686
+0.5,14.65,9,In The Paint (Non-RA),Jump,1,0.4606808
+3.4,30.05,25,Above the Break 3,Jump,0,0.35962993
+-3.8,8.65,5,In The Paint (Non-RA),Jump,0,0.40659872
+7.5,29.25,25,Above the Break 3,Jump,1,0.3184352
+-14.5,30.75,29,Above the Break 3,Jump,0,0.17906274
+-0.0,5.55,0,Restricted Area,Layup,1,0.7127577
+0.2,5.05,0,Restricted Area,Dunk,1,0.90865433
+-2.7,6.15,2,Restricted Area,Layup,0,0.59282774
+-2.7,14.55,9,In The Paint (Non-RA),Layup,0,0.34449
+-1.5,6.15,1,Restricted Area,Layup,1,0.6702812
+7.1,29.45,25,Above the Break 3,Jump,0,0.35546437
+-2.3,6.05,2,Restricted Area,Jump,1,0.5570494
+-1.5,12.05,6,In The Paint (Non-RA),Jump,1,0.4395522
+-4.2,7.95,4,In The Paint (Non-RA),Layup,0,0.40622666
+-0.1,5.55,0,Restricted Area,Layup,0,0.74778795
+15.9,23.65,24,Above the Break 3,Jump,1,0.31805396
+-2.3,9.35,4,In The Paint (Non-RA),Jump,1,0.44757766
+-0.6,5.55,0,Restricted Area,Layup,0,0.725345
+-1.6,8.45,3,Restricted Area,Hook,0,0.47148916
+15.1,24.45,24,Above the Break 3,Jump,0,0.37544477
+1.0,29.85,24,Above the Break 3,Jump,0,0.3818014
+-0.0,29.85,24,Above the Break 3,Jump,1,0.38156176
+-3.6,9.95,5,In The Paint (Non-RA),Hook,0,0.46301973
+-23.3,11.65,24,Right Corner 3,Jump,1,0.381284
+-0.2,5.55,0,Restricted Area,Dunk,1,0.9336872
+-22.9,13.25,24,Right Corner 3,Jump,1,0.38219833
+-13.7,27.15,25,Above the Break 3,Jump,1,0.37061858
+-0.5,10.25,5,In The Paint (Non-RA),Jump,0,0.4590344
+-0.0,5.25,0,Restricted Area,Tip,1,0.6314023
+5.8,29.15,24,Above the Break 3,Jump,0,0.3694726
+-18.4,23.15,25,Above the Break 3,Jump,0,0.36913893
+-9.4,28.25,24,Above the Break 3,Jump,0,0.36834913
+1.0,5.15,1,Restricted Area,Jump,0,0.5773732
+-3.2,15.55,10,In The Paint (Non-RA),Jump,1,0.44379905
+-23.3,10.05,23,Right Corner 3,Jump,0,0.4268686
+-1.7,9.45,4,In The Paint (Non-RA),Jump,0,0.42745304
+1.0,6.55,1,Restricted Area,Layup,0,0.66618437
+13.7,24.95,23,Above the Break 3,Jump,0,0.37355214
+10.3,27.45,24,Above the Break 3,Jump,0,0.37292027
+-23.3,13.05,24,Right Corner 3,Jump,0,0.38340706
+23.3,4.75,23,Left Corner 3,Jump,0,0.39544016
+-0.1,5.65,0,Restricted Area,Dunk,1,0.9235028
+0.6,10.05,4,In The Paint (Non-RA),Hook,1,0.4898986
+13.1,26.25,24,Above the Break 3,Jump,0,0.37073642
+2.5,5.55,2,Restricted Area,Hook,0,0.572751
+15.6,24.15,24,Above the Break 3,Jump,1,0.37022814
+-18.0,23.45,25,Above the Break 3,Jump,0,0.36898306
+0.2,13.45,8,In The Paint (Non-RA),Jump,1,0.47233292
+0.7,5.25,0,Restricted Area,Dunk,1,0.90907353
+-1.5,11.15,6,In The Paint (Non-RA),Jump,1,0.44803846
+7.0,6.35,7,In The Paint (Non-RA),Hook,1,0.467733
+-5.1,6.85,5,In The Paint (Non-RA),Hook,0,0.47349513
+-4.0,8.65,5,In The Paint (Non-RA),Layup,0,0.3744459
+-1.3,4.75,1,Restricted Area,Layup,1,0.7098964
+-23.3,11.15,24,Right Corner 3,Jump,0,0.37834224
+0.6,4.25,1,Restricted Area,Dunk,1,0.87439287
+-0.2,30.45,25,Above the Break 3,Jump,0,0.31761345
+1.2,6.95,2,Restricted Area,Layup,0,0.5612663
+0.9,31.95,26,Above the Break 3,Jump,1,0.3700285
+-0.9,6.75,1,Restricted Area,Layup,1,0.6675239
+19.2,22.75,25,Above the Break 3,Jump,0,0.37127075
+10.4,29.15,26,Above the Break 3,Jump,0,0.3651828
+-3.2,10.75,6,In The Paint (Non-RA),Hook,0,0.46912202
+-0.5,8.95,3,Restricted Area,Layup,0,0.4905264
+-15.0,27.05,26,Above the Break 3,Jump,1,0.36190182
+13.1,4.85,13,Mid-Range,Jump,0,0.42047882
+-0.1,6.35,1,Restricted Area,Dunk,1,0.87319434
+17.4,25.65,26,Above the Break 3,Jump,0,0.36042595
+23.8,6.45,23,Left Corner 3,Jump,0,0.3836758
+1.6,8.35,3,Restricted Area,Jump,1,0.47361904
+1.8,10.75,5,In The Paint (Non-RA),Layup,1,0.37329778
+9.3,30.05,26,Above the Break 3,Jump,0,0.3583104
+-0.7,6.45,1,Restricted Area,Layup,1,0.65792847
+0.7,6.45,1,Restricted Area,Layup,0,0.6860986
+0.1,6.85,1,Restricted Area,Layup,1,0.71117175
+0.2,6.35,1,Restricted Area,Layup,1,0.69111973
+1.2,81.65,76,Backcourt,Jump,0,0.06896819
+-22.2,17.45,25,Above the Break 3,Jump,1,0.37532854
+-2.2,25.25,20,Mid-Range,Jump,1,0.40373698
+1.2,31.15,25,Above the Break 3,Jump,1,0.3795426
+6.1,24.25,19,Mid-Range,Jump,1,0.42901045
+-10.0,29.55,26,Above the Break 3,Jump,1,0.35987633
+-10.0,21.55,19,Mid-Range,Jump,0,0.43114007
+23.2,8.65,23,Left Corner 3,Jump,0,0.37549326
+1.0,7.25,2,Restricted Area,Layup,0,0.5552381
+23.3,12.55,24,Left Corner 3,Jump,0,0.37426525
+0.4,6.45,1,Restricted Area,Layup,1,0.6682591
+10.2,28.95,25,Above the Break 3,Jump,0,0.36200574
+0.4,12.05,6,In The Paint (Non-RA),Jump,1,0.46776304
+-9.9,29.15,25,Above the Break 3,Jump,1,0.36278418
+10.8,28.55,25,Above the Break 3,Jump,1,0.36058235
+23.2,12.35,24,Left Corner 3,Jump,0,0.3686644
+-22.8,14.15,24,Above the Break 3,Jump,1,0.37326005
+-2.0,9.55,4,In The Paint (Non-RA),Jump,1,0.43387192
+2.0,13.75,8,In The Paint (Non-RA),Jump,1,0.43305975
+-22.8,6.55,22,Right Corner 3,Jump,1,0.32745737
+21.2,3.85,21,Mid-Range,Jump,1,0.41184297
+0.4,8.15,2,Restricted Area,Dunk,1,0.8774037
+7.1,8.65,7,In The Paint (Non-RA),Jump,0,0.43715793
+-17.4,31.95,31,Above the Break 3,Jump,0,0.31864625
+0.4,16.55,11,In The Paint (Non-RA),Jump,0,0.46436116
+-13.4,27.35,25,Above the Break 3,Jump,1,0.37611246
+1.8,10.45,5,In The Paint (Non-RA),Hook,0,0.4687185
+-0.0,5.25,0,Restricted Area,Tip,0,0.63800806
+-0.0,5.25,0,Restricted Area,Tip,1,0.63800806
+-22.1,17.75,25,Above the Break 3,Jump,0,0.38691074
+-4.7,9.35,6,In The Paint (Non-RA),Layup,1,0.37553164
+1.6,7.75,2,Restricted Area,Dunk,1,0.8425043
+-2.8,8.35,4,In The Paint (Non-RA),Layup,1,0.41553912
+4.2,13.05,8,In The Paint (Non-RA),Jump,1,0.45249444
+1.2,6.95,2,Restricted Area,Layup,1,0.5658489
+3.4,6.35,3,Restricted Area,Layup,1,0.4966525
+-5.5,8.15,6,In The Paint (Non-RA),Jump,1,0.43922082
+5.8,31.05,26,Above the Break 3,Jump,0,0.36058
+-6.6,8.25,7,In The Paint (Non-RA),Jump,1,0.43934885
+20.8,5.55,20,Mid-Range,Jump,1,0.40242374
+17.2,23.15,24,Above the Break 3,Jump,1,0.37015656
+7.8,11.65,10,In The Paint (Non-RA),Jump,0,0.44017202
+22.8,4.25,22,Left Corner 3,Jump,0,0.3949785
+14.7,25.65,25,Above the Break 3,Jump,0,0.3677551
+-0.0,5.25,0,Restricted Area,Tip,0,0.62555474
+19.2,20.95,24,Above the Break 3,Jump,1,0.37246257
+5.8,8.35,6,In The Paint (Non-RA),Layup,1,0.37361103
+-18.1,23.25,25,Above the Break 3,Jump,0,0.3601568
+15.9,29.55,29,Above the Break 3,Jump,0,0.26781982
+14.0,27.25,26,Above the Break 3,Jump,0,0.38179594
+-21.0,22.15,26,Above the Break 3,Jump,0,0.3692203
+20.1,15.75,22,Mid-Range,Jump,0,0.38646352
+1.1,11.95,6,In The Paint (Non-RA),Jump,1,0.44845116
+-1.8,8.85,4,In The Paint (Non-RA),Dunk,1,0.6112312
+22.3,6.75,22,Left Corner 3,Jump,1,0.38436833
+-7.7,5.35,7,In The Paint (Non-RA),Jump,0,0.4260633
+3.9,8.35,4,In The Paint (Non-RA),Layup,1,0.41563728
+-5.3,29.75,25,Above the Break 3,Jump,1,0.3682952
+4.3,7.75,4,In The Paint (Non-RA),Layup,1,0.41655466
+-2.6,9.75,5,In The Paint (Non-RA),Hook,0,0.47268736
+-2.6,30.35,25,Above the Break 3,Jump,1,0.3744506
+-10.4,7.35,10,Mid-Range,Jump,0,0.44223094
+0.2,9.25,4,In The Paint (Non-RA),Hook,0,0.5008015
+6.4,34.45,29,Above the Break 3,Jump,1,0.34766936
+-10.7,21.65,19,Mid-Range,Jump,1,0.43316364
+1.3,7.15,2,Restricted Area,Dunk,0,0.7871439
+-1.7,16.05,10,In The Paint (Non-RA),Jump,1,0.45847595
+0.1,35.05,29,Above the Break 3,Jump,0,0.36190686
+17.5,22.55,24,Above the Break 3,Jump,0,0.36925194
+2.1,6.05,2,Restricted Area,Dunk,1,0.759952
+16.1,24.95,25,Above the Break 3,Jump,0,0.36831242
+0.6,10.35,5,In The Paint (Non-RA),Layup,0,0.37888956
+8.3,15.65,13,Mid-Range,Jump,0,0.43663287
+17.0,22.85,24,Above the Break 3,Jump,0,0.36654496
+-1.5,10.35,5,In The Paint (Non-RA),Layup,0,0.36173922
+-0.4,8.35,3,Restricted Area,Dunk,1,0.7582426
+16.2,23.95,24,Above the Break 3,Jump,0,0.2673844
+0.9,19.35,14,Mid-Range,Jump,1,0.45646852
+19.7,22.45,26,Above the Break 3,Jump,1,0.37779862
+0.6,7.45,2,Restricted Area,Dunk,1,0.8412901
+8.2,29.55,25,Above the Break 3,Jump,0,0.37331575
+-0.0,8.35,3,Restricted Area,Dunk,1,0.7596744
+16.2,24.55,25,Above the Break 3,Jump,0,0.36824995
+18.5,22.85,25,Above the Break 3,Jump,1,0.36812457
+22.5,26.35,30,Above the Break 3,Jump,0,0.34114343
+-22.5,12.25,23,Right Corner 3,Jump,1,0.37986344
+-2.0,8.45,3,Restricted Area,Dunk,1,0.6671641
+0.1,31.05,25,Above the Break 3,Jump,0,0.37796485
+23.5,5.95,23,Left Corner 3,Jump,0,0.38480157
+9.7,7.05,9,Mid-Range,Jump,0,0.44060388
+7.0,11.55,9,In The Paint (Non-RA),Jump,0,0.4382032
+20.1,20.75,25,Above the Break 3,Jump,0,0.37318993
+-3.1,5.85,3,Restricted Area,Layup,0,0.4827289
+-0.0,5.25,0,Restricted Area,Tip,0,0.60036916
+19.9,20.95,25,Above the Break 3,Jump,0,0.3670701
+10.5,29.65,26,Above the Break 3,Jump,1,0.29338437
+20.5,20.75,25,Above the Break 3,Jump,0,0.2557486
+21.1,26.25,29,Above the Break 3,Jump,0,0.34966555
+-5.3,9.85,7,In The Paint (Non-RA),Layup,0,0.37100452
+7.6,17.55,14,In The Paint (Non-RA),Jump,1,0.44341564
+12.7,28.45,26,Above the Break 3,Jump,1,0.365215
+11.3,28.35,25,Above the Break 3,Jump,0,0.37031776
+1.2,7.55,2,Restricted Area,Dunk,1,0.8239378
+-21.3,4.45,21,Mid-Range,Jump,0,0.3921019
+23.2,10.55,23,Left Corner 3,Jump,1,0.3770289
+22.9,15.75,25,Above the Break 3,Jump,0,0.37759852
+-23.2,16.45,25,Above the Break 3,Jump,1,0.37583
+5.5,15.15,11,In The Paint (Non-RA),Jump,0,0.4442633
+1.7,7.75,3,Restricted Area,Dunk,1,0.66145164
+2.2,6.45,2,Restricted Area,Layup,0,0.5792004
+0.2,7.75,2,Restricted Area,Dunk,1,0.8383884
+8.9,4.45,8,Mid-Range,Jump,0,0.42223123
+20.5,19.95,25,Above the Break 3,Jump,1,0.37367052
+19.9,23.65,27,Above the Break 3,Jump,1,0.34796017
+-11.2,27.55,24,Above the Break 3,Jump,1,0.35743654
+1.3,14.45,9,In The Paint (Non-RA),Jump,0,0.44439772
+8.9,29.15,25,Above the Break 3,Jump,0,0.34811425
+-14.2,52.65,49,Backcourt,Jump,1,0.0629577
+-6.5,31.85,27,Above the Break 3,Jump,0,0.3339496
+3.7,6.65,3,Restricted Area,Layup,0,0.49027643
+-7.5,10.05,8,In The Paint (Non-RA),Jump,0,0.43721175
+1.7,7.25,2,Restricted Area,Tip,1,0.5713194
+4.7,11.25,7,In The Paint (Non-RA),Jump,1,0.44174674
+-6.2,18.95,15,In The Paint (Non-RA),Jump,1,0.44561777
+-7.4,29.95,25,Above the Break 3,Jump,0,0.3731657
+-2.1,14.15,9,In The Paint (Non-RA),Jump,0,0.45007777
+-1.5,6.85,2,Restricted Area,Tip,1,0.56945854
+2.5,11.85,7,In The Paint (Non-RA),Hook,0,0.47117144
+-3.3,18.35,13,In The Paint (Non-RA),Jump,1,0.447707
+3.1,7.95,4,In The Paint (Non-RA),Layup,1,0.416337
+-10.2,29.25,26,Above the Break 3,Jump,0,0.3620634
+-2.5,12.15,7,In The Paint (Non-RA),Jump,1,0.44993472
+-15.4,27.45,27,Above the Break 3,Jump,0,0.34974715
+-8.6,10.55,10,Mid-Range,Layup,0,0.3584101
+3.4,9.05,5,In The Paint (Non-RA),Layup,1,0.3719366
+10.5,7.95,10,Mid-Range,Hook,0,0.46383744
+-3.7,13.15,8,In The Paint (Non-RA),Jump,0,0.44438
+-22.9,9.85,23,Right Corner 3,Jump,0,0.34435275
+-22.8,10.35,23,Right Corner 3,Jump,1,0.37177053
+13.0,27.45,25,Above the Break 3,Jump,0,0.37172914
+-3.4,12.95,8,In The Paint (Non-RA),Hook,1,0.46865103
+-1.1,31.65,26,Above the Break 3,Jump,0,0.37422395
+0.9,30.95,25,Above the Break 3,Jump,0,0.3771816
+-4.2,30.05,25,Above the Break 3,Jump,1,0.37173215
+5.0,14.45,10,In The Paint (Non-RA),Jump,0,0.45130756
+9.9,32.55,29,Above the Break 3,Jump,1,0.3478951
+-2.9,6.15,3,Restricted Area,Layup,1,0.49368855
+4.7,13.15,9,In The Paint (Non-RA),Jump,1,0.45121226
+-5.4,13.65,9,In The Paint (Non-RA),Hook,0,0.46825117
+0.1,6.35,1,Restricted Area,Hook,0,0.65351903
+-6.2,10.25,7,In The Paint (Non-RA),Layup,0,0.37802196
+-0.5,8.45,3,Restricted Area,Tip,0,0.50774986
+-3.3,10.45,6,In The Paint (Non-RA),Layup,1,0.378553
+-11.8,28.25,25,Above the Break 3,Jump,0,0.368769
+-6.0,17.45,13,In The Paint (Non-RA),Jump,1,0.44515324
+11.4,28.35,25,Above the Break 3,Jump,1,0.36837277
+20.0,21.95,26,Above the Break 3,Jump,0,0.36698714
+2.7,12.15,7,In The Paint (Non-RA),Hook,1,0.48668647
+1.8,9.25,4,In The Paint (Non-RA),Layup,0,0.39506328
+-22.7,12.35,23,Right Corner 3,Jump,1,0.34602493
+3.3,20.15,15,Mid-Range,Jump,1,0.47445193
+-7.8,8.05,8,In The Paint (Non-RA),Jump,1,0.43618953
+-0.0,5.75,0,Restricted Area,Dunk,1,0.9170492
+0.2,6.35,1,Restricted Area,Dunk,1,0.89184684
+-2.6,6.95,3,Restricted Area,Layup,1,0.49007198
+3.6,21.15,16,Mid-Range,Jump,1,0.44617712
+5.3,36.45,31,Above the Break 3,Jump,0,0.32772747
+18.5,23.75,26,Above the Break 3,Jump,0,0.36087328
+4.8,36.35,31,Above the Break 3,Jump,0,0.32747772
+-4.2,8.65,5,In The Paint (Non-RA),Jump,1,0.43897158
+-14.7,26.75,26,Above the Break 3,Jump,0,0.36087748
+10.8,28.45,25,Above the Break 3,Jump,0,0.36789402
+-2.3,21.65,16,Mid-Range,Jump,0,0.4553506
+-0.5,6.45,1,Restricted Area,Layup,0,0.67092127
+-0.6,17.25,12,In The Paint (Non-RA),Jump,1,0.4737695
+14.7,26.45,25,Above the Break 3,Jump,0,0.3674873
+-7.2,6.55,7,In The Paint (Non-RA),Layup,0,0.37842378
+-21.9,18.45,25,Above the Break 3,Jump,0,0.37703285
+3.6,8.65,4,In The Paint (Non-RA),Layup,0,0.40852877
+0.7,6.85,1,Restricted Area,Dunk,0,0.88555205
+-4.8,29.85,25,Above the Break 3,Jump,1,0.329755
+-16.3,32.95,32,Above the Break 3,Jump,0,0.31455916
+-17.6,23.85,25,Above the Break 3,Jump,0,0.36901718
+-2.9,13.55,8,In The Paint (Non-RA),Jump,1,0.44180164
+-3.2,10.05,5,In The Paint (Non-RA),Jump,1,0.44251668
+18.6,23.55,26,Above the Break 3,Jump,1,0.36540636
+-23.0,11.25,23,Right Corner 3,Jump,0,0.379815
+2.0,11.15,6,In The Paint (Non-RA),Jump,0,0.44530073
+-0.0,5.25,0,Restricted Area,Tip,1,0.65232354
+19.4,15.15,21,Mid-Range,Jump,1,0.379326
+-23.4,15.35,25,Above the Break 3,Jump,0,0.37661582
+2.3,31.45,26,Above the Break 3,Jump,0,0.35895354
+5.6,10.65,7,In The Paint (Non-RA),Layup,1,0.37172064
+10.3,29.65,26,Above the Break 3,Jump,0,0.35591185
+1.3,11.45,6,In The Paint (Non-RA),Jump,1,0.44431826
+16.9,18.85,21,Mid-Range,Jump,1,0.37219
+-4.9,20.55,16,Mid-Range,Jump,1,0.43718678
+-12.4,27.85,25,Above the Break 3,Jump,0,0.35900062
+6.1,7.95,6,In The Paint (Non-RA),Layup,1,0.3631475
+-22.4,17.75,25,Above the Break 3,Jump,0,0.37327507
+-14.2,26.45,25,Above the Break 3,Jump,1,0.35602927
+16.3,29.55,29,Above the Break 3,Jump,0,0.29222322
+0.7,9.15,3,Restricted Area,Layup,1,0.4822496
+23.3,13.25,24,Left Corner 3,Jump,0,0.36739776
+-14.2,23.05,22,Mid-Range,Jump,0,0.37043223
+3.8,5.85,3,Restricted Area,Layup,0,0.48842055
+2.0,7.45,2,Restricted Area,Layup,1,0.55029786
+-14.7,27.75,26,Above the Break 3,Jump,1,0.3492911
+0.1,5.95,0,Restricted Area,Layup,1,0.7188531
+-2.6,13.75,8,In The Paint (Non-RA),Jump,1,0.43849465
+-12.3,28.85,26,Above the Break 3,Jump,0,0.31435975
+-23.0,4.75,23,Right Corner 3,Jump,1,0.4044928
+-18.4,23.25,25,Above the Break 3,Jump,0,0.3747445
+-0.2,14.45,9,In The Paint (Non-RA),Jump,1,0.4666538
+0.1,7.25,2,Restricted Area,Layup,0,0.5685346
+0.5,6.75,1,Restricted Area,Layup,0,0.67225426
+-19.7,21.15,25,Above the Break 3,Jump,0,0.3805466
+-0.0,7.25,2,Restricted Area,Dunk,1,0.86339283
+-2.7,7.95,3,Restricted Area,Jump,1,0.4534827
+-0.0,6.85,1,Restricted Area,Layup,1,0.67217404
+-8.7,8.95,9,Mid-Range,Jump,0,0.4403451
+-2.5,13.05,8,In The Paint (Non-RA),Jump,0,0.45013577
+-0.0,5.25,0,Restricted Area,Tip,0,0.6340559
+-0.0,5.25,0,Restricted Area,Tip,1,0.6340559
+0.9,6.35,1,Restricted Area,Layup,0,0.66807854
+13.8,30.05,28,Above the Break 3,Jump,0,0.34976783
+-1.3,9.65,4,In The Paint (Non-RA),Jump,0,0.45054823
+-20.7,5.25,20,Mid-Range,Jump,1,0.40176764
+15.3,25.95,25,Above the Break 3,Jump,0,0.36847216
+14.1,26.45,25,Above the Break 3,Jump,0,0.3699728
+-0.5,13.05,7,In The Paint (Non-RA),Jump,1,0.47595885
+1.3,8.05,3,Restricted Area,Layup,1,0.49149013
+1.7,7.25,2,Restricted Area,Layup,0,0.56140256
+22.9,5.95,22,Left Corner 3,Jump,1,0.38967538
+12.9,27.55,25,Above the Break 3,Jump,0,0.36710328
+-0.2,6.75,1,Restricted Area,Dunk,1,0.89787525
+20.5,12.85,21,Mid-Range,Jump,0,0.3759146
+-20.5,20.15,25,Above the Break 3,Jump,0,0.3442557
+-22.3,13.65,23,Right Corner 3,Jump,0,0.24733427
+23.2,4.75,23,Left Corner 3,Jump,0,0.3859831
+0.5,6.35,1,Restricted Area,Dunk,0,0.8773654
+19.6,10.75,20,Mid-Range,Jump,0,0.40222213
+9.6,28.95,25,Above the Break 3,Jump,0,0.37172186
+-1.7,8.55,3,Restricted Area,Tip,0,0.4924965
+0.2,6.45,1,Restricted Area,Dunk,1,0.8889309
